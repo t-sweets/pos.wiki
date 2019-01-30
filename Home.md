@@ -1,2 +1,2 @@
 # pages
-[api/v1](/t-sweets/pos/wiki/api-v1)
+[api/v1](/t-sweets/pos/wiki/v1)
